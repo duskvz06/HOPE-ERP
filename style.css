@@ -294,3 +294,119 @@ a:hover {
     color: white;
     cursor: pointer;
 }
+
+
+
+
+
+/* HOPE ERP Dashboard Design */
+
+.dashboard .navbar {
+    background: white;
+    padding: 18px 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(40, 90, 130, 0.08);
+}
+
+.dashboard .navbar h2 {
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.dashboard-content {
+    max-width: 1100px;
+    margin: 55px auto 30px;
+    text-align: left;
+}
+
+.dashboard-content h1 {
+    text-align: left;
+    font-size: 32px;
+    color: #354c75;
+    margin-bottom: 12px;
+}
+
+.dashboard-content > p {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.dashboard-content h2 {
+    font-size: 21px;
+    margin: 35px 0 18px;
+    color: #354c75;
+}
+
+.dashboard-modules {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.module-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(40, 90, 130, 0.08);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.module-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 22px rgba(40, 90, 130, 0.13);
+}
+
+.module-card h3 {
+    color: #354c75;
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.module-card p {
+    color: #71819a;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.account-info {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    margin-top: 30px;
+    box-shadow: 0 5px 18px rgba(40, 90, 130, 0.08);
+}
+
+.account-info h3 {
+    color: #354c75;
+    margin-bottom: 12px;
+}
+
+.account-info p {
+    font-size: 14px;
+    color: #71819a;
+}
+
+@media (max-width: 768px) {
+    .dashboard-modules {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .dashboard-content {
+        margin-top: 35px;
+    }
+}
+
+@media (max-width: 500px) {
+    .dashboard-modules {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard {
+        padding: 15px 5%;
+    }
+
+    .dashboard-content h1 {
+        font-size: 26px;
+    }
+}
+

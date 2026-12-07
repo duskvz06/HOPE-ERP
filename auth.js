@@ -21,7 +21,10 @@ if (registerForm) {
 
         const { data, error } = await supabase.auth.signUp({
             email: email,
-            password: password
+            password: password,
+            options: {
+                emailRedirectTo: window.location.origin + "/login.html"
+            }
         });
 
         if (error) {
@@ -93,7 +96,10 @@ if (newPasswordForm) {
 
     if (data.session) {
         newPasswordForm.classList.remove("hidden");
-        resetEmailForm.classList.add("hidden");
+
+        if (resetEmailForm) {
+            resetEmailForm.classList.add("hidden");
+        }
     }
 
     newPasswordForm.addEventListener("submit", async function (e) {
