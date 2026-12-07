@@ -1,0 +1,296 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #edf8ff, #72b9ed);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow-x: hidden;
+    position: relative;
+}
+
+/* Cloud shapes */
+
+.cloud {
+    position: fixed;
+    width: 160px;
+    height: 50px;
+    background: rgba(255, 255, 255, 0.5);
+    border-radius: 50px;
+    z-index: 0;
+}
+
+.cloud::before {
+    content: "";
+    position: absolute;
+    width: 65px;
+    height: 65px;
+    background: inherit;
+    border-radius: 50%;
+    top: -30px;
+    left: 25px;
+}
+
+.cloud::after {
+    content: "";
+    position: absolute;
+    width: 80px;
+    height: 60px;
+    background: inherit;
+    border-radius: 50%;
+    top: -20px;
+    right: 15px;
+}
+
+.cloud-one {
+    bottom: 30px;
+    left: -45px;
+}
+
+.cloud-two {
+    bottom: 55px;
+    right: -60px;
+    transform: scale(1.1);
+}
+
+.cloud-three {
+    top: 45%;
+    right: -115px;
+    transform: scale(0.8);
+}
+
+/* Form card */
+
+.container {
+    width: 380px;
+    max-width: 90%;
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+    position: relative;
+    z-index: 1;
+    box-shadow: 0 8px 25px rgba(40, 90, 130, 0.15);
+}
+
+/* Circle design */
+
+.avatar-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.avatar-circle {
+    width: 85px;
+    height: 85px;
+    background: #a9b8f5;
+    border-radius: 50%;
+    position: relative;
+}
+
+.avatar-inner-dot {
+    width: 35px;
+    height: 35px;
+    background: white;
+    border-radius: 50%;
+    position: absolute;
+    top: 5px;
+    right: 5px;
+}
+
+/* Headings */
+
+h1 {
+    text-align: center;
+    font-size: 25px;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #888;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* Input fields */
+
+.form-group {
+    margin-bottom: 17px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    color: #444;
+    margin-bottom: 7px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    outline: none;
+    font-size: 14px;
+}
+
+.form-group input:focus {
+    border-color: #8da4ee;
+}
+
+/* Eye icons */
+
+.input-with-icon {
+    position: relative;
+}
+
+.input-with-icon input {
+    padding-right: 42px;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+.toggle-password img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
+/* Remember me and forgot password */
+
+.options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    margin: 15px 0 20px;
+    color: #666;
+}
+
+.remember {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.remember input {
+    accent-color: #e8c34b;
+}
+
+.options a {
+    color: #7188d6;
+}
+
+/* Buttons */
+
+.primary-btn {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    background: #a9b8f5;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.primary-btn:hover {
+    background: #899ce7;
+}
+
+/* Footer */
+
+.form-footer {
+    display: flex;
+    justify-content: center;
+    margin-top: 22px;
+    font-size: 12px;
+    color: #777;
+}
+
+a {
+    color: #7188d6;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Messages */
+
+.message {
+    margin-top: 15px;
+    font-size: 13px;
+    text-align: center;
+    color: #555;
+}
+
+/* Reset password form */
+
+.hidden {
+    display: none;
+}
+
+/* Main landing page */
+
+.dashboard {
+    display: block;
+    padding: 25px 7%;
+    background: linear-gradient(to bottom, #edf8ff, #72b9ed);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+}
+
+.navbar h2 {
+    color: #354c75;
+}
+
+.dashboard-content {
+    text-align: center;
+    margin-top: 150px;
+    color: #354c75;
+}
+
+.dashboard-content h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.dashboard-content p {
+    color: #536d91;
+    margin-bottom: 15px;
+}
+
+.logout-btn {
+    padding: 11px 25px;
+    border: none;
+    border-radius: 7px;
+    background: #899ce7;
+    color: white;
+    cursor: pointer;
+}

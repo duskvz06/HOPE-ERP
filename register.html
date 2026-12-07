@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="cloud cloud-one"></div>
+    <div class="cloud cloud-two"></div>
+    <div class="cloud cloud-three"></div>
+
+    <div class="container">
+
+        <div class="avatar-container">
+            <div class="avatar-circle">
+                <div class="avatar-inner-dot"></div>
+            </div>
+        </div>
+
+        <h1>Registration</h1>
+        <p class="subtitle">Create your account</p>
+
+        <form id="registerForm">
+
+            <div class="form-group">
+                <label for="registerEmail">Email</label>
+                <input type="email" id="registerEmail" required>
+            </div>
+
+            <div class="form-group">
+                <label for="registerPassword">Password</label>
+                <div class="input-with-icon">
+                    <input type="password" id="registerPassword" required>
+                    <button
+                        type="button"
+                        class="toggle-password"
+                        data-target="registerPassword"
+                        aria-label="Show password"
+                    >
+                        <img src="eye-close-up.png" alt="Show password">
+                    </button>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="confirmPassword">Confirm Password</label>
+                <div class="input-with-icon">
+                    <input type="password" id="confirmPassword" required>
+                    <button
+                        type="button"
+                        class="toggle-password"
+                        data-target="confirmPassword"
+                        aria-label="Show password"
+                    >
+                        <img src="eye-close-up.png" alt="Show password">
+                    </button>
+                </div>
+            </div>
+
+            <button type="submit" class="primary-btn">Register</button>
+
+            <p id="registerMessage" class="message"></p>
+
+            <div class="form-footer">
+                <span>Already a User? <a href="login.html">Login now</a></span>
+            </div>
+
+        </form>
+    </div>
+
+    <script src="password-toggle.js"></script>
+    <script type="module" src="auth.js"></script>
+
+</body>
+</html>

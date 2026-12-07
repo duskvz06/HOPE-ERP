@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="cloud cloud-one"></div>
+    <div class="cloud cloud-two"></div>
+    <div class="cloud cloud-three"></div>
+
+    <div class="container">
+
+        <div class="avatar-container">
+            <div class="avatar-circle">
+                <div class="avatar-inner-dot"></div>
+            </div>
+        </div>
+
+        <h1>Welcome Back!</h1>
+        <p class="subtitle">Sign in to continue</p>
+
+        <form id="loginForm">
+
+            <div class="form-group">
+                <label for="loginEmail">Email</label>
+                <input type="email" id="loginEmail" required>
+            </div>
+
+            <div class="form-group">
+                <label for="loginPassword">Password</label>
+                <div class="input-with-icon">
+                    <input type="password" id="loginPassword" required>
+                    <button
+                        type="button"
+                        class="toggle-password"
+                        data-target="loginPassword"
+                        aria-label="Show password"
+                    >
+                        <img src="eye-close-up.png" alt="Show password">
+                    </button>
+                </div>
+            </div>
+
+            <div class="options">
+                <label class="remember">
+                    <input type="checkbox"> Remember me
+                </label>
+                <a href="reset-password.html">Forgot password?</a>
+            </div>
+
+            <button type="submit" class="primary-btn">Login</button>
+
+            <p id="loginMessage" class="message"></p>
+
+            <div class="form-footer">
+                <span>New User? <a href="register.html">Register Here</a></span>
+            </div>
+
+        </form>
+    </div>
+
+    <script src="password-toggle.js"></script>
+    <script type="module" src="auth.js"></script>
+
+</body>
+</html>
