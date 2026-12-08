@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Management | HOPE, Inc.</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard">
+
+    <nav class="navbar">
+        <h2>HOPE, Inc. | Customer Management</h2>
+        <a href="index.html">Back to Dashboard</a>
+    </nav>
+
+    <div class="dashboard-content">
+
+        <h1>Customer Records</h1>
+        <p>View registered customer information.</p>
+
+        <p id="customerMessage">Loading customer records...</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Customer No.</th>
+                    <th>Name</th>
+                    <th>Address</th>
+                    <th>Payment Terms</th>
+                </tr>
+            </thead>
+
+            <tbody id="customerTableBody">
+            </tbody>
+        </table>
+
+    </div>
+
+    <script type="module" src="auth.js"></script>
+
+</body>
+</html>

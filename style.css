@@ -410,3 +410,9 @@ a:hover {
     }
 }
 
+a.module-card {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+}
